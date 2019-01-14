@@ -13,4 +13,13 @@ myCollection.add(new ItemStack(Items.APPLE, 1));
 
 // The following will NOT stack, because it has a different meta value
 myCollection.add(new ItemStack(Items.APPLE, 1, 1));
+
+// Even though this is a different object, it _will_ reduce the stacksize of the internal apple.
+myCollection.remove(new ItemStack(Items.APPLE, 1));
+
+// This will return an iterator that emits all items that have the `Items.APPLE` item.
+myCollection.iterator(new ItemStack(Items.APPLE, 1), ItemMatch.ITEM);
+
+// This will return an iterator that emits all items that have the `Items.APPLE` item AND meta value 0.
+myCollection.iterator(new ItemStack(Items.APPLE, 1, 0), ItemMatch.ITEM | ItemMatch.DAMAGE);
 ```
