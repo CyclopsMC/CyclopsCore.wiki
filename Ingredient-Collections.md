@@ -41,7 +41,7 @@ These stacking collections implement the [`IIngredientCollapsedCollection`](http
 
 ## Non-stacking collections
 
-* [IngredientArrayList]: (http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientArrayList.html): An ingredient collection backed by an `ArrayList`. This is good for random-access in a collection of ingredients with a fixed order.
+* [IngredientArrayList]:(http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientArrayList.html): An ingredient collection backed by an `ArrayList`. This is good for random-access in a collection of ingredients with a fixed order.
 * [IngredientLinkedList](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientLinkedList.html): An ingredient collection backed by a `LinkedList`. This is good for iteration over collection of ingredients with a fixed order.
 * [IngredientHashSet](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientHashSet.html): An ingredient collection backed by a `HashSet`. This is good for very fast lookups by exact instance.
 * [IngredientTreeSet](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientTreeSet.html): An ingredient collection backed by a `TreeSet`. This is good for fast lookups by exact instance, _and_ efficiently maintaining a sorted collection.
