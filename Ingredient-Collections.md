@@ -23,3 +23,23 @@ myCollection.iterator(new ItemStack(Items.APPLE, 1), ItemMatch.ITEM);
 // This will return an iterator that emits all items that have the `Items.APPLE` item AND meta value 0.
 myCollection.iterator(new ItemStack(Items.APPLE, 1, 0), ItemMatch.ITEM | ItemMatch.DAMAGE);
 ```
+
+Obviously, there's much more you can do with this API.
+It supports different types of [datastructures](#datastructures),
+compatibility with the Java Stream API,
+[NBT serialization and other helpers](#helpers),
+integration with the [`IIngredientComponentStorage`](https://github.com/CyclopsMC/CommonCapabilitiesAPI/wiki/Ingredient-Components#storage) interface,
+efficient algorithms to [calculate diffs between collections](#difference-calculation),
+and more!
+
+# Datastructures
+
+TODO
+
+# Helpers
+
+TODO
+
+# Difference Calculation
+
+TODO
