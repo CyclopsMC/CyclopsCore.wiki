@@ -54,7 +54,11 @@ These stacking collections implement the [`IIngredientCollapsedCollection`](http
 
 # Helpers
 
-TODO
+The [`IngredientCollections`](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientCollections.html) offers several static helper methods. The most notable are the following:
+
+* `serialize`: Serializes an `IIngredientCollection` to NBT.
+* `deserialize`: Deserializes an `IIngredientCollection` from NBT.
+* `sort`: Creates an `IngredientArrayList` containing all instances from the given `IIngredientCollection` where all instances are sorted by the given comparator.
 
 # Difference Calculation
 
