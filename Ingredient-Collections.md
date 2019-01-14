@@ -54,7 +54,7 @@ These stacking collections implement the [`IIngredientCollapsedCollection`](http
 
 # Helpers
 
-The [`IngredientCollections`](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientCollections.html) offers several static helper methods. The most notable are the following:
+The [`IngredientCollections`](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientCollections.html) class offers several static helper methods. The most notable are the following:
 
 * `serialize`: Serializes an `IIngredientCollection` to NBT.
 * `deserialize`: Deserializes an `IIngredientCollection` from NBT.
