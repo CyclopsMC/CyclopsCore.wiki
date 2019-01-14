@@ -62,4 +62,7 @@ The [`IngredientCollections`](http://cyclopsmc.github.io/CyclopsCore/org/cyclops
 
 # Difference Calculation
 
-TODO
+[`IngredientCollectionDiffHelpers`](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/diff/IngredientCollectionDiffHelpers.html) provides methods to efficiently _calculate_ the difference between two ingredient collections,
+and _apply_ a difference to a mutable ingredient collection.
+
+[`IngredientCollectionDiffManager`](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/diff/IngredientCollectionDiffManager.html) is a stateful helper that allows easier continuous difference calculations. It is for example being used by the Integrated Dynamics [`IngredientObserver`](http://cyclopsmc.github.io/IntegratedDynamics/org/cyclops/integrateddynamics/core/network/IngredientObserver.html) to efficiently observe the ingredients inside a network.
