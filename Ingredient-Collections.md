@@ -47,9 +47,10 @@ These stacking collections implement the [`IIngredientCollapsedCollection`](http
 * [IngredientTreeSet](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientTreeSet.html): An ingredient collection backed by a `TreeSet`. This is good for fast lookups by exact instance, _and_ efficiently maintaining a sorted collection.
 
 ## Stacking collections
-* [IngredientCollectionPrototypeMap](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientCollectionPrototypeMap.html): 
-* [](): 
-* [](): 
+* [IngredientCollectionPrototypeMap](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientCollectionPrototypeMap.html): An ingredient collection backed by a mapping from ingredient prototype to its quantity. This is good for fast lookups and queries by exact instances.
+* [IngredientCollectionSingleClassified](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientCollectionSingleClassified.html): An ingredient collection that adds a single index based on a [`IngredientComponentCategoryType`](http://cyclopsmc.github.io/CommonCapabilities/org/cyclops/commoncapabilities/api/ingredient/IngredientComponentCategoryType.html) of the ingredient component. This is efficient for queries based on the given category's match condition, but requires more memory to store the index.
+* [IngredientCollectionMultiClassified](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientCollectionMultiClassified.html): Just like `IngredientCollectionSingleClassified`, but indexes over _all_ category types of an ingredient component. As such, this requires even more memory, but allows efficient queries for _any_ match condition.
+* [IngredientCollectionQuantitativeGrouper](http://cyclopsmc.github.io/CyclopsCore/org/cyclops/cyclopscore/ingredient/collection/IngredientCollectionQuantitativeGrouper.html): A wrapper over another ingredient collection that automatically (un)stacks instances for additions and deletions. This is less efficient, but useful if you want to quickly wrap over another already-existing ingredient collection.
 
 # Helpers
 
