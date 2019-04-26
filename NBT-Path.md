@@ -42,3 +42,25 @@ Output:
  c: "V"
 }
 ```
+
+## Get a nested child with special characters in its name
+
+NBT:
+```
+{
+ a*: {
+  b: {
+   c: "V"
+  }
+ }
+}
+```
+
+NBT Path: `$["a*"].b`
+
+Output:
+```
+{
+ c: "V"
+}
+```
