@@ -64,3 +64,47 @@ Output:
  c: "V"
 }
 ```
+
+## Get all children of a tag
+
+NBT:
+```
+{
+ a: {
+  b: "B",
+  c: "C"
+ }
+}
+```
+
+NBT Path: `$.a*`
+
+Output:
+```
+[
+ "B",
+ "C"
+]
+```
+
+## Get all children of a list
+
+NBT:
+```
+{
+ a: [
+  "B",
+  "C"
+ ]
+}
+```
+
+NBT Path: `$.a*`
+
+Output:
+```
+[
+ "B",
+ "C"
+]
+```
