@@ -18,3 +18,27 @@ Next to selecting nested fields, other expressions are supported as well:
 | `[fieldA,fieldB,fieldC]` or `[0,3,5]` | A selection of NBT tag fields by names, or NBT list elements by indexes. The combination of fields and indexes is not allowed. |
 | `[0:10:2]` | List slice operator, corresponding to `[start:end:step]`. Only _start_ is required, the other elements may be omitted. |
 | `?()` | Filter expressions over NBT tags or lists. (e.g. `[?(@.childName < 10)]`) |
+
+# Examples
+
+## Get a nested child
+
+NBT:
+```
+{
+ a: {
+  b: {
+   c: "V"
+  }
+ }
+}
+```
+
+NBT Path: `$.a.b`
+
+Output:
+```
+{
+ c: "V"
+}
+```
