@@ -21,7 +21,7 @@ Next to selecting nested fields, other expressions are supported as well:
 
 # Examples
 
-## Get a nested child
+## A nested child
 
 NBT:
 ```
@@ -43,7 +43,7 @@ Output:
 }
 ```
 
-## Get a nested child with special characters in its name
+## A nested child with special characters in its name
 
 NBT:
 ```
@@ -65,7 +65,7 @@ Output:
 }
 ```
 
-## Get all children of a tag
+## All children of a tag
 
 NBT:
 ```
@@ -87,7 +87,7 @@ Output:
 ]
 ```
 
-## Get all children of a list
+## All children of a list
 
 NBT:
 ```
@@ -106,5 +106,144 @@ Output:
 [
  "B",
  "C"
+]
+```
+
+## A specific list element
+
+NBT:
+```
+{
+ a: [
+  "B",
+  "C"
+ ]
+}
+```
+
+NBT Path: `$.a[1]`
+
+Output:
+```
+"C"
+```
+
+## Specific list elements
+
+NBT:
+```
+{
+ a: [
+  "B",
+  "C",
+  "D"
+ ]
+}
+```
+
+NBT Path: `$.a[0,2]`
+
+Output:
+```
+[
+ "B",
+ "D"
+]
+```
+
+## Specific tag elements
+
+NBT:
+```
+{
+ a: {
+  b: "B",
+  c: "C",
+  d: "D"
+ }
+}
+```
+
+NBT Path: `$.a[b,d]`
+
+Output:
+```
+[
+ "B",
+ "D"
+]
+```
+
+## Slicing list elements
+
+NBT:
+```
+{
+ a: [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+  "5"
+ ]
+}
+```
+
+NBT Path: `$.a[1:4:2]`
+
+Output:
+```
+[
+ "1",
+ "3"
+]
+```
+
+## Get list length
+
+NBT:
+```
+{
+ a: [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+  "5"
+ ]
+}
+```
+
+NBT Path: `$.a.length`
+
+Output:
+```
+6
+```
+
+## Filter list elements
+
+NBT:
+```
+{
+ a: [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+  "5"
+ ]
+}
+```
+
+NBT Path: `$.a[?(@ == "3")]`
+
+Output:
+```
+[
+ "3"
 ]
 ```
