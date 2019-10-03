@@ -1,3 +1,5 @@
+**Note: The Recipe XML system has been deprecated since Minecraft 1.14 in favor of Vanilla recipe JSON files**
+
 From the moment this mod is loaded, a folder ``cyclopscore`` will be checked in the config folder.
 You can place any ``*.xml`` inside this folder. You can choose your own folder hierarchy inside this folder, so ``cyclopscore/folder1/folder2/recipes.xml`` will also be loaded.
 
